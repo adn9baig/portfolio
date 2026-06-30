@@ -1,0 +1,11 @@
+- `[x]` Copy and organize assets (Resume, Hero Image, Hero Video, Certificates, Project Screenshots)
+- `[x]` Update index.html with new title and SEO metadata
+- `[x]` Update src/data/portfolioData.js with Mirza Adnan Baig's resume data
+- `[x]` Repurpose ContentCreator.jsx to represent AI & Automation Focus
+- `[x]` Update Internships.jsx labels to represent Professional Work Experience
+- `[x]` Update Navbar.jsx to resolve hardcoded mailto links
+- `[x]` Verify Hero video playback, Play Reel button, and controls
+- `[x]` Verify Resume download functionality
+- `[x]` Verify Contact Form submission and Gmail redirect fallback
+- `[x]` Run build & lint checks (npm run build succeeded, eslint CLI has a native Node compatibility warning with util.styleText on Node v20.11.1)
+- `[x]` Verify local rendering in a browser
